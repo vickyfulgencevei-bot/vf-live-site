@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Documentation — VF Live</title>
+  <meta name="description" content="Guide d'utilisation de VF Live : régie, téléphones caméras, Direct, préparation, plateformes, conseils.">
+  <link rel="icon" href="assets/favicon.png">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="./"><img src="assets/logo.png" alt="">VF Live</a>
+    <nav>
+      <a href="./#fonctions">Fonctions</a>
+      <a href="./#installation">Installation</a>
+      <a href="./#feuille-de-route">Feuille de route</a>
+      <a class="on" href="documentation.html">Documentation</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap doc">
+  <aside>
+    <a href="#principe">Le principe</a>
+    <a href="#regie">Créer une régie</a>
+    <a href="#cameras">Ajouter des téléphones caméras</a>
+    <a href="#sport">Mode Sport</a>
+    <a href="#direct">Mode Direct</a>
+    <a href="#preparation">Préparation</a>
+    <a href="#studio">Studio</a>
+    <a href="#plateformes">Plateformes de diffusion</a>
+    <a href="#conseils">Conseils de tournage</a>
+    <a href="#limites">Limites connues</a>
+    <a href="#confidentialite">Confidentialité</a>
+  </aside>
+  <article>
+    <h2 id="principe">Le principe</h2>
+    <p>Un iPhone joue le rôle de <strong>régie</strong> : il reçoit les images des caméras, ajoute l'habillage (score,
+      titres, logos, bandeaux), et envoie le direct aux plateformes. D'autres téléphones peuvent servir de
+      <strong>caméras</strong> : ils n'envoient que leur image (et leur son en mode Sport) à la régie, sur le même Wi-Fi.</p>
+    <div class="note">Seule la régie connaît les adresses et clés de diffusion. Elles sont rangées dans le trousseau
+      sécurisé de l'iPhone et ne sont jamais envoyées aux téléphones caméras.</div>
+
+    <h2 id="regie">Créer une régie</h2>
+    <ol>
+      <li>Ouvrez VF Live sur le téléphone principal, puis <kbd>Créer une régie</kbd> (ou choisissez directement
+        <em>Sport</em> ou un type d'événement sur l'accueil).</li>
+      <li>Tenez le téléphone couché pour le mode Sport ; en Direct, l'écran suit le sens du téléphone.</li>
+      <li>L'aperçu montre exactement l'image qui sera envoyée.</li>
+    </ol>
+
+    <h2 id="cameras">Ajouter des téléphones caméras</h2>
+    <ol>
+      <li>Sur la régie : touchez <kbd>+ Caméra</kbd>. Un QR code s'affiche, valable 15 minutes, avec un code de secours à 4 chiffres.</li>
+      <li>Sur l'autre téléphone (même Wi-Fi) : VF Live › <kbd>Rejoindre une régie</kbd> › <kbd>Scanner le QR code</kbd>.
+        Vous pouvez aussi viser le QR code avec l'appareil photo de l'iPhone : VF Live s'ouvre et rejoint la régie
+        (VF Live doit déjà être installé).</li>
+      <li>Le téléphone passe en mode caméra. Le cadre devient <strong style="color:var(--live)">rouge</strong> quand il est à l'antenne.</li>
+    </ol>
+    <p>Depuis la régie, vous pouvez renommer une caméra, voir sa cadence, son débit, sa latence, sa batterie et sa
+      chaleur, ou la déconnecter. Si la caméra à l'antenne perd sa liaison, sa dernière image reste affichée deux
+      secondes, puis la régie passe toute seule sur une autre caméra : le direct ne s'arrête pas. Un téléphone qui
+      revient retrouve sa place sans nouveau QR code.</p>
+
+    <h2 id="sport">Mode Sport</h2>
+    <ul>
+      <li><strong>Avant le match</strong> : équipes (6 sur le terrain + 6 remplaçants par défaut, réglable), joueurs (on peut coller une liste), compétition, durée des périodes.</li>
+      <li><strong>Pendant le match</strong> : choisissez une caméra dans l'aperçu, puis <kbd>ENVOYER</kbd> (coupe, fondu ou volet avec logo). Buts, cartons et changements s'enregistrent d'un toucher ; le score et les bandeaux se mettent à jour.</li>
+      <li><strong>Ralenti</strong> : le bouton <kbd>RALENTI</kbd> rejoue les dernières secondes, au ralenti, avec une transition au logo de la chaîne.</li>
+      <li><strong>Chrono</strong> : périodes, pause, temps additionnel, correction à la seconde ; prolongations et tirs au but en option.</li>
+    </ul>
+
+    <h2 id="direct">Mode Direct (églises, cérémonies, conférences, commerces)</h2>
+    <ul>
+      <li>Choisissez le format : <strong>16:9</strong> (YouTube, Facebook), <strong>9:16</strong> (TikTok, Instagram) ou <strong>carré</strong>.</li>
+      <li>Habillage prêt à l'emploi selon l'activité : intervenants, versets, produits avec prix, annonces, bandeaux défilants, sponsors, écrans « Avant le début », « Pause » et « Fin ».</li>
+      <li><strong>Plusieurs caméras</strong> : la rangée sous l'aperçu montre ce téléphone et les téléphones caméras ; un toucher met une caméra à l'antenne, en coupe ou en fondu. Le son vient du téléphone de la régie (ou de son micro externe).</li>
+      <li>Rien n'est à l'antenne à l'ouverture : vous activez chaque élément quand vous le voulez, même pendant le direct.</li>
+    </ul>
+
+    <h2 id="preparation">Préparation</h2>
+    <p>L'accueil › <kbd>Préparation</kbd> rassemble tout ce qu'il faut régler avant une diffusion, avec l'état de chaque
+      point (prêt ou à faire). Quand tout est réglé, <kbd>Enregistrer l'actuelle</kbd> garde la configuration (habillage,
+      logos, ralentis, transitions, image des caméras, son, plateformes) pour la réappliquer d'un toucher la prochaine
+      fois. Les équipes et les matchs ne sont pas touchés ; les clés de diffusion restent dans le trousseau.</p>
+
+    <h2 id="studio">Studio : enregistrer, habiller, monter</h2>
+    <p>Le bouton <kbd>REC</kbd> (régie Sport et Direct) enregistre l'<strong>image finale</strong>, habillage compris,
+      sur l'iPhone. L'enregistrement continue si Internet coupe ; sa qualité (720p ou 1080p, trois niveaux) se règle à
+      part de celle du direct, et il peut démarrer seul à chaque direct. Si l'app s'arrête net, le film est récupéré
+      au lancement suivant, jusqu'aux dernières secondes écrites.</p>
+    <p><strong>Sans Internet</strong> : dans le Direct, REC fonctionne sans lancer de diffusion ; en Sport,
+      <kbd>Studio hors connexion</kbd> fait tourner la régie (caméras, score, ralentis) uniquement pour l'enregistrer.</p>
+    <p>L'accueil › <kbd>Studio</kbd> rassemble les directs enregistrés, les vidéos importées (Photos, Fichiers) et les
+      productions : renommer, dupliquer, supprimer, enregistrer dans Photos, partager.</p>
+    <ul>
+      <li><strong>Habiller et diffuser</strong> : la vidéo remplace la caméra du Direct ; titres, bandeaux, logos et sponsors
+        s'y ajoutent. La mention <strong>PRÉENREGISTRÉ</strong> reste toujours à l'image, pour ne jamais faire passer une
+        vidéo pour un direct.</li>
+      <li><strong>Montage</strong> : couper et assembler, volume de chaque morceau, coupe ou fondu, recadrage, couleurs,
+        musique de fond, formats 16:9, 9:16 et 1:1, aperçu immédiat, export HD ou 4K si l'iPhone le permet. Les vidéos
+        d'origine ne sont jamais modifiées.</li>
+    </ul>
+
+    <h2 id="plateformes">Plateformes de diffusion</h2>
+    <p>Aujourd'hui, VF Live diffuse avec l'<strong>adresse du serveur</strong> et la <strong>clé de diffusion</strong>
+      données par la plateforme (RTMP ou RTMPS) :</p>
+    <ul>
+      <li><strong>Facebook</strong> : <a href="https://www.facebook.com/live/producer" rel="noopener">Live Producer</a> ›
+        « Logiciel de diffusion » ; aide : <a href="https://www.facebook.com/business/help/593310264553282" rel="noopener">à propos de Live Producer</a>.</li>
+      <li><strong>YouTube</strong> : <a href="https://studio.youtube.com" rel="noopener">YouTube Studio</a> › Diffuser en direct ;
+        aide : <a href="https://support.google.com/youtube/answer/2907883" rel="noopener">diffuser avec un encodeur</a>.
+        La première activation du direct d'une chaîne peut demander jusqu'à 24 h.</li>
+      <li><strong>TikTok</strong> : la clé n'est fournie qu'aux comptes autorisés par TikTok
+        (<a href="https://livecenter.tiktok.com/producer" rel="noopener">LIVE Center</a>). VF Live ne peut pas contourner cette règle.</li>
+      <li><strong>Autre serveur</strong> : toute adresse <code>rtmp://</code> ou <code>rtmps://</code>.</li>
+    </ul>
+    <div class="note">La connexion directe à Facebook, YouTube et TikTok (se connecter sur leur page officielle, sans
+      clé à copier) est prévue. Elle ne sera annoncée qu'une fois validée et autorisée par chaque plateforme.</div>
+
+    <h2 id="conseils">Conseils de tournage</h2>
+    <ul>
+      <li>Branchez la régie sur secteur et évitez le plein soleil : l'iPhone réduit seul la qualité s'il chauffe.</li>
+      <li>Placez les téléphones caméras près de la box Wi-Fi ou de la régie ; la feuille <em>Caméras</em> dit si la liaison est fragile.</li>
+      <li>Faites un essai de quelques minutes avant l'événement (son, cadrage, plateforme).</li>
+      <li>Un micro externe branché sur la régie améliore beaucoup le son des prises de parole.</li>
+    </ul>
+
+    <h2 id="limites">Limites connues</h2>
+    <ul>
+      <li>Les téléphones caméras ne fonctionnent qu'en réseau local (même Wi-Fi). Pas de caméra à distance par Internet pour l'instant.</li>
+      <li>La liaison locale entre téléphones n'est pas chiffrée ; l'entrée dans la régie est protégée par un jeton temporaire. Aucune clé ne circule.</li>
+      <li>Viser le QR code avec l'appareil photo ne propose pas encore le téléchargement si VF Live n'est pas installé.</li>
+      <li>Les zones réservées aux boutons de TikTok et Instagram (format vertical) sont des estimations.</li>
+      <li>La 4K n'est pas proposée en direct (seulement à l'export d'un montage, si l'iPhone le permet).</li>
+      <li>Le studio n'a pas encore été essayé sur un vrai iPhone (durée, chaleur et place prise par de longs enregistrements à mesurer).</li>
+    </ul>
+
+    <h2 id="confidentialite">Confidentialité</h2>
+    <p>VF Live ne crée pas de compte et n'envoie vos données à aucun serveur de VF : équipes, réglages et vidéos restent
+      sur votre iPhone. Les images partent seulement vers les plateformes que vous choisissez. Ce site ne dépose pas de
+      cookie et ne mesure pas l'audience.</p>
+  </article>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>VF Live · une application VF</span>
+    <span><a href="./">Accueil</a></span>
+  </div>
+</footer>
+</body>
+</html>
