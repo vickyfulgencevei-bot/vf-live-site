@@ -1,6 +1,6 @@
 :root {
   --bg: #0b0d10; --panel: #14171c; --panel2: #1a1e24; --line: #232830;
-  --text: #e9ecf1; --muted: #9aa3af; --amber: #e8b874; --live: #e53935; --ready: #4cc38a;
+  --text: #e9ecf1; --muted: #9aa3af; --amber: #5aa8ff; --live: #e53935; --ready: #4cc38a;
   --radius: 14px;
 }
 * { box-sizing: border-box; }
@@ -36,7 +36,7 @@ nav a:hover, nav a.on { color: var(--text); text-decoration: none; }
 .cta { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 8px; }
 .btn { display: inline-block; padding: 11px 18px; border-radius: 12px; font-weight: 700; font-size: 15px;
        background: var(--panel2); border: 1px solid var(--line); color: var(--text); }
-.btn.primary { background: rgba(232, 184, 116, .14); border-color: rgba(232, 184, 116, .5); color: var(--amber); }
+.btn.primary { background: rgba(90, 168, 255, .14); border-color: rgba(90, 168, 255, .5); color: var(--amber); }
 .btn:hover { text-decoration: none; filter: brightness(1.12); }
 
 section { padding: 44px 0; border-top: 1px solid var(--line); }
